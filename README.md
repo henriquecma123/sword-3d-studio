@@ -1,3 +1,5 @@
+> **Moved.** Sword 3D Studio now lives in [SWORDHealth/design-creative-tools-deployed](https://github.com/SWORDHealth/design-creative-tools-deployed/tree/master/tools/sword-3d-studio) under `tools/sword-3d-studio/`, and is hosted at <https://creativetools.swordhealth.tech/app/sword-3d-studio/>. This repo is no longer updated.
+
 # Sword 3D Studio
 
 Product shots of Sword devices from any angle, in the browser, grouped by health area:
